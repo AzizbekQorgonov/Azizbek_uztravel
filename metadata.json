@@ -1,0 +1,6 @@
+{
+  "name": "UZTRAVEL",
+  "description": "Uzbekistan professional travel and tour agency portal featuring custom tours, booking inquiries, smart AI travel advisory, and interactive amoCRM integration setups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
